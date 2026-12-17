@@ -1,0 +1,194 @@
+id,alpha2,alpha3,en
+1,af,afg,Afghanistan
+2,al,alb,Albania
+3,dz,dza,Algeria
+4,ad,and,Andorra
+5,ao,ago,Angola
+6,ag,atg,Antigua and Barbuda
+7,ar,arg,Argentina
+8,am,arm,Armenia
+9,au,aus,Australia
+10,at,aut,Austria
+11,az,aze,Azerbaijan
+12,bs,bhs,Bahamas
+13,bh,bhr,Bahrain
+14,bd,bgd,Bangladesh
+15,bb,brb,Barbados
+16,by,blr,Belarus
+17,be,bel,Belgium
+18,bz,blz,Belize
+19,bj,ben,Benin
+20,bt,btn,Bhutan
+21,bo,bol,"Bolivia, Plurinational State of"
+22,ba,bih,Bosnia and Herzegovina
+23,bw,bwa,Botswana
+24,br,bra,Brazil
+25,bn,brn,Brunei Darussalam
+26,bg,bgr,Bulgaria
+27,bf,bfa,Burkina Faso
+28,bi,bdi,Burundi
+29,kh,khm,Cambodia
+30,cm,cmr,Cameroon
+31,ca,can,Canada
+32,cv,cpv,Cabo Verde
+33,cf,caf,Central African Republic
+34,td,tcd,Chad
+35,cl,chl,Chile
+36,cn,chn,China
+37,co,col,Colombia
+38,km,com,Comoros
+39,cg,cog,Congo
+40,cd,cod,"Congo, Democratic Republic of the"
+41,cr,cri,Costa Rica
+42,ci,civ,Cote d'Ivoire
+43,hr,hrv,Croatia
+44,cu,cub,Cuba
+45,cy,cyp,Cyprus
+46,cz,cze,Czechia
+47,dk,dnk,Denmark
+48,dj,dji,Djibouti
+49,dm,dma,Dominica
+50,do,dom,Dominican Republic
+51,ec,ecu,Ecuador
+52,eg,egy,Egypt
+53,sv,slv,El Salvador
+54,gq,gnq,Equatorial Guinea
+55,er,eri,Eritrea
+56,ee,est,Estonia
+57,et,eth,Ethiopia
+58,fj,fji,Fiji
+59,fi,fin,Finland
+60,fr,fra,France
+61,ga,gab,Gabon
+62,gm,gmb,Gambia
+63,ge,geo,Georgia
+64,de,deu,Germany
+65,gh,gha,Ghana
+66,gr,grc,Greece
+67,gd,grd,Grenada
+68,gt,gtm,Guatemala
+69,gn,gin,Guinea
+70,gw,gnb,Guinea-Bissau
+71,gy,guy,Guyana
+72,ht,hti,Haiti
+73,hn,hnd,Honduras
+74,hu,hun,Hungary
+75,is,isl,Iceland
+76,in,ind,India
+77,id,idn,Indonesia
+78,ir,irn,"Iran, Islamic Republic of"
+79,iq,irq,Iraq
+80,ie,irl,Ireland
+81,il,isr,Israel
+82,it,ita,Italy
+83,jm,jam,Jamaica
+84,jp,jpn,Japan
+85,jo,jor,Jordan
+86,kz,kaz,Kazakhstan
+87,ke,ken,Kenya
+88,ki,kir,Kiribati
+89,kp,prk,"Korea, Democratic People's Republic of"
+90,kr,kor,"Korea, Republic of"
+91,kw,kwt,Kuwait
+92,kg,kgz,Kyrgyzstan
+93,la,lao,Lao People's Democratic Republic
+94,lv,lva,Latvia
+95,lb,lbn,Lebanon
+96,ls,lso,Lesotho
+97,lr,lbr,Liberia
+98,ly,lby,Libya
+99,li,lie,Liechtenstein
+100,lt,ltu,Lithuania
+101,lu,lux,Luxembourg
+102,mk,mkd,North Macedonia
+103,mg,mdg,Madagascar
+104,mw,mwi,Malawi
+105,my,mys,Malaysia
+106,mv,mdv,Maldives
+107,ml,mli,Mali
+108,mt,mlt,Malta
+109,mh,mhl,Marshall Islands
+110,mr,mrt,Mauritania
+111,mu,mus,Mauritius
+112,mx,mex,Mexico
+113,fm,fsm,"Micronesia, Federated States of"
+114,ma,mar,Morocco
+115,md,mda,"Moldova, Republic of"
+116,mc,mco,Monaco
+117,mn,mng,Mongolia
+118,me,mne,Montenegro
+119,mz,moz,Mozambique
+120,mm,mmr,Myanmar
+121,na,nam,Namibia
+122,nr,nru,Nauru
+123,np,npl,Nepal
+124,nl,nld,Netherlands
+125,nz,nzl,New Zealand
+126,ni,nic,Nicaragua
+127,ne,ner,Niger
+128,ng,nga,Nigeria
+129,no,nor,Norway
+130,om,omn,Oman
+131,pk,pak,Pakistan
+132,pw,plw,Palau
+133,pa,pan,Panama
+134,pg,png,Papua New Guinea
+135,py,pry,Paraguay
+136,pe,per,Peru
+137,ph,phl,Philippines
+138,pl,pol,Poland
+139,pt,prt,Portugal
+140,qa,qat,Qatar
+141,ro,rou,Romania
+142,ru,rus,Russian Federation
+143,rw,rwa,Rwanda
+144,kn,kna,Saint Kitts and Nevis
+145,lc,lca,Saint Lucia
+146,vc,vct,Saint Vincent and the Grenadines
+147,ws,wsm,Samoa
+148,sm,smr,San Marino
+149,st,stp,Sao Tome and Principe
+150,sa,sau,Saudi Arabia
+151,sn,sen,Senegal
+152,rs,srb,Serbia
+153,sc,syc,Seychelles
+154,sl,sle,Sierra Leone
+155,sg,sgp,Singapore
+156,sk,svk,Slovakia
+157,si,svn,Slovenia
+158,sb,slb,Solomon Islands
+159,so,som,Somalia
+160,za,zaf,South Africa
+161,ss,ssd,South Sudan
+162,es,esp,Spain
+163,lk,lka,Sri Lanka
+164,sd,sdn,Sudan
+165,sr,sur,Suriname
+166,sz,swz,Eswatini
+167,se,swe,Sweden
+168,ch,che,Switzerland
+169,sy,syr,Syrian Arab Republic
+170,tj,tjk,Tajikistan
+171,tz,tza,"Tanzania, United Republic of"
+172,th,tha,Thailand
+173,tl,tls,Timor-Leste
+174,tg,tgo,Togo
+175,to,ton,Tonga
+176,tt,tto,Trinidad and Tobago
+177,tn,tun,Tunisia
+178,tr,tur,Turkey
+179,tm,tkm,Turkmenistan
+180,tv,tuv,Tuvalu
+181,ug,uga,Uganda
+182,ua,ukr,Ukraine
+183,ae,are,United Arab Emirates
+184,gb,gbr,United Kingdom of Great Britain and Northern Ireland
+185,us,usa,United States of America
+186,uy,ury,Uruguay
+187,uz,uzb,Uzbekistan
+188,vu,vut,Vanuatu
+189,ve,ven,"Venezuela, Bolivarian Republic of"
+190,vn,vnm,Viet Nam
+191,ye,yem,Yemen
+192,zm,zmb,Zambia
+193,zw,zwe,Zimbabwe
